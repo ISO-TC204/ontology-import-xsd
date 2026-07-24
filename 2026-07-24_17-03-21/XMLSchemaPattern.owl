@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xml:base="http://www.w3.org/2001/XMLSchema#">
+
+  <!-- Datatypes commonly used in RDF/OWL -->
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#string">
+    <rdfs:label>xsd:string</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#boolean">
+    <rdfs:label>xsd:boolean</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#decimal">
+    <rdfs:label>xsd:decimal</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#integer">
+    <rdfs:label>xsd:integer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#long">
+    <rdfs:label>xsd:long</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#int">
+    <rdfs:label>xsd:int</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#short">
+    <rdfs:label>xsd:short</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#byte">
+    <rdfs:label>xsd:byte</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#short"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">
+    <rdfs:label>xsd:nonNegativeInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#positiveInteger">
+    <rdfs:label>xsd:positiveInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#nonPositiveInteger">
+    <rdfs:label>xsd:nonPositiveInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#negativeInteger">
+    <rdfs:label>xsd:negativeInteger</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#nonPositiveInteger"/>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#float">
+    <rdfs:label>xsd:float</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#double">
+    <rdfs:label>xsd:double</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdfs:label>xsd:date</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#time">
+    <rdfs:label>xsd:time</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdfs:label>xsd:dateTime</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dateTimeStamp">
+    <rdfs:label>xsd:dateTimeStamp</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#duration">
+    <rdfs:label>xsd:duration</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dayTimeDuration">
+    <rdfs:label>xsd:dayTimeDuration</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#yearMonthDuration">
+    <rdfs:label>xsd:yearMonthDuration</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#anyURI">
+    <rdfs:label>xsd:anyURI</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#base64Binary">
+    <rdfs:label>xsd:base64Binary</rdfs:label>
+  </rdfs:Datatype>
+
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#hexBinary">
+    <rdfs:label>xsd:hexBinary</rdfs:label>
+  </rdfs:Datatype>
+
+</rdf:RDF>
