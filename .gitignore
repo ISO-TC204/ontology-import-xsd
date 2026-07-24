@@ -1,0 +1,7 @@
+.DS_Store
+site/
+venv/
+~/
+docs/catalog-v001.xml
+.cursor/
+.vscode/
